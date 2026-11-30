@@ -3,7 +3,7 @@ En plus des fonctionnalités déjà présentes dans la plupart des logiciels de 
 
 La dernière version se trouve ici : https://drive.google.com/file/d/1bjZRbkg-mgQCn6SLtM6hYLi0r8DpG-X1/view?usp=sharing 
 
-Voici la
+Détail des fonctionnalités :
 
 Guidage
  	Guidage sur 1 à 6 étoiles, avec étoile de secours
